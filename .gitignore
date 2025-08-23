@@ -3,3 +3,5 @@
 /starnet/utils/plotting.py
 /scripts/
 /demo/.ipynb_checkpoints/
+__pycache__/
+*.pyc
